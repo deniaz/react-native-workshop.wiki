@@ -1,4 +1,4 @@
-![Header](http://i.imgur.com/JIjbCRU.png)
+![Header](http://i.imgur.com/zSeGvk8.png)
 
 # General Links 💂
 * [React Native Docs](https://facebook.github.io/react-native)
