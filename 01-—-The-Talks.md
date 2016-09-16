@@ -17,8 +17,8 @@ Body
 ----
 {
   "coords": {
-    "lat": 5678,
-    "lng": 6789,
+    "lat": 47.419881,
+    "lng": 9.3705851,
     "accuracy": 12
   },
   "battery": {
