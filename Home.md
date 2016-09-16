@@ -1,6 +1,6 @@
 ![NCamp16](http://i.imgur.com/xLeeO00.png)
 
-# General Links 💂
+# 💂 General Links
 * [React Native Docs](https://facebook.github.io/react-native)
 * [Learn ES2015](https://babeljs.io/docs/learn-es2015)
 * [A Guide to Flexbox](https://css-tricks.com/css/a-guide-to-flexbox)
